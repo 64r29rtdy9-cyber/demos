@@ -24,7 +24,7 @@
    6. CREATOR BIO ....... the "[Add a short bio...]" text in the About section.
    7. HERO STILLS ...... the three phones in the hero now show AI-generated
                           still images from assets/img/ (center .phone-main =
-                          Titanic POV, now an autoplaying video; sides = Pompeii and What if). Optional:
+                          Titanic POV; sides = Pompeii and What if). Optional:
                           replace any still with a vertical <video> (9:16).
    8. EXAMPLE CLIPS ..... the three vertical frames in "Video examples"
                           ("Titanic POV", "Pompeii's last minute",
@@ -59,7 +59,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-video" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-stills" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -133,9 +133,12 @@
           <div class="phone phone-main">
             <div class="phone-notch" aria-hidden="true"></div>
             <div class="phone-screen art art-titanic">
-              <video class="scene-img" data-video-auto autoplay muted loop playsinline preload="metadata" poster="assets/img/titanic-pov.webp" data-src="assets/video/titanic-pov.mp4" width="720" height="1280" aria-label="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky"></video>
+              <img class="scene-img" src="assets/img/titanic-pov.webp" alt="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky" width="720" height="1280" fetchpriority="high" decoding="async" />
               <div class="letterbox letterbox-top"><span>REC ● 00:00:02</span><span>9:16</span></div>
               <div class="letterbox letterbox-bottom"></div>
+              <button class="play-btn" type="button" aria-label="Titanic POV preview image" disabled>
+                <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              </button>
               <div class="phone-caption">
                 <span class="cap-line">You're the lookout</span>
                 <span class="cap-line cap-accent">on the Titanic.</span>
@@ -180,13 +183,14 @@
           <figure class="clip reveal">
             <div class="clip-frame">
               <div class="clip-screen art art-titanic">
-                <video class="scene-img" data-video-lazy muted loop playsinline preload="none" poster="assets/img/titanic-pov.webp" data-src="assets/video/titanic-pov.mp4" width="720" height="1280" aria-label="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky"></video>
+                <img class="scene-img" src="assets/img/titanic-pov.webp" alt="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky" width="720" height="1280" loading="lazy" decoding="async" />
                 <div class="letterbox letterbox-top"><span>SCENE 01</span></div>
                 <div class="letterbox letterbox-bottom"></div>
                 <div class="clip-caption">
                   <span class="cap-line">You're the lookout</span>
                   <span class="cap-line cap-accent">on the Titanic.</span>
                 </div>
+                <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
               </div>
             </div>
             <figcaption><b>Titanic POV</b><span>Historical point of view</span></figcaption>
@@ -569,6 +573,6 @@
     <a class="btn cta-checkout" href="#checkout" data-checkout tabindex="-1">Enroll now</a>
   </div>
 
-  <script src="assets/js/main.js?v=20261229-video"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
