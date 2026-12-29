@@ -64,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-pricing" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-free-price" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -480,15 +480,14 @@
               <p class="plan-desc">Everything you need to start making and posting faceless AI videos.</p>
             </div>
             <div class="plan-pricing">
-              <p class="trial-label">$0 for your first 7 days</p>
+              <p class="price-regular"><span class="sr-only">Regular price: </span><s id="regular-price-basic" data-monthly="$39.99" data-annual="$399">$39.99</s></p>
               <p class="price-line">
-                <span class="price-amount" data-monthly="$39.99" data-annual="$399">$39.99</span>
-                <span class="price-note" data-monthly="/month" data-annual="/year">/month</span>
+                <span class="price-amount">$0.00</span>
+                <span class="price-note">today</span>
               </p>
-              <div class="plan-billing">
-                <p data-billing="monthly">Billed monthly after your free trial.</p>
+              <div class="plan-billing" id="billing-terms-basic">
+                <p class="price-then" data-monthly="then $39.99/month after your 7-day free trial" data-annual="then $399/year (≈ $33.25/mo) after your 7-day free trial">then $39.99/month after your 7-day free trial</p>
                 <div data-billing="annual" hidden>
-                  <p>≈ $33.25/mo, billed yearly</p>
                   <p class="plan-save">Save $80.88 per year</p>
                 </div>
               </div>
@@ -499,7 +498,7 @@
               <li>New lessons as AI tools change</li>
             </ul>
             <div class="plan-action">
-              <a class="btn btn-lg btn-block cta-checkout plan-btn-basic" href="#checkout" data-plan-checkout="basic" aria-describedby="trial-terms-basic">
+              <a class="btn btn-lg btn-block cta-checkout plan-btn-basic" href="#checkout" data-plan-checkout="basic" aria-describedby="billing-terms-basic trial-terms-basic">
                 Start 7-day free trial
                 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
@@ -515,15 +514,14 @@
               <p class="plan-desc">For creators who want advanced lessons, extra resources and personal feedback.</p>
             </div>
             <div class="plan-pricing">
-              <p class="trial-label">$0 for your first 7 days</p>
+              <p class="price-regular"><span class="sr-only">Regular price: </span><s id="regular-price-plus" data-monthly="$89.99" data-annual="$899">$89.99</s></p>
               <p class="price-line">
-                <span class="price-amount" data-monthly="$89.99" data-annual="$899">$89.99</span>
-                <span class="price-note" data-monthly="/month" data-annual="/year">/month</span>
+                <span class="price-amount">$0.00</span>
+                <span class="price-note">today</span>
               </p>
-              <div class="plan-billing">
-                <p data-billing="monthly">Billed monthly after your free trial.</p>
+              <div class="plan-billing" id="billing-terms-plus">
+                <p class="price-then" data-monthly="then $89.99/month after your 7-day free trial" data-annual="then $899/year (≈ $74.92/mo) after your 7-day free trial">then $89.99/month after your 7-day free trial</p>
                 <div data-billing="annual" hidden>
-                  <p>≈ $74.92/mo, billed yearly</p>
                   <p class="plan-save">Save $180.88 per year</p>
                 </div>
               </div>
@@ -537,7 +535,7 @@
               <li>Monthly feedback on your videos</li>
             </ul>
             <div class="plan-action">
-              <a class="btn btn-lg btn-block cta-checkout" href="#checkout" data-plan-checkout="plus" aria-describedby="trial-terms-plus">
+              <a class="btn btn-lg btn-block cta-checkout" href="#checkout" data-plan-checkout="plus" aria-describedby="billing-terms-plus trial-terms-plus">
                 Start 7-day free trial
                 <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </a>
@@ -637,12 +635,12 @@
   <!-- ============ STICKY MOBILE CTA ============ -->
   <div class="sticky-cta" id="stickyCta" aria-hidden="true">
     <div class="sticky-price">
-      <b>Free for 7 days</b>
-      <small>Cancel anytime</small>
+      <b>$0.00 today</b>
+      <small data-sticky-monthly="then $39.99/mo" data-sticky-annual="then $399/year">then $39.99/mo</small>
     </div>
     <a class="btn cta-checkout" href="#pricing" tabindex="-1">Start free trial</a>
   </div>
 
-  <script src="assets/js/main.js?v=20261229-pricing"></script>
+  <script src="assets/js/main.js?v=20261229-free-price"></script>
 </body>
 </html>

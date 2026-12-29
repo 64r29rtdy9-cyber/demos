@@ -562,3 +562,14 @@ em { font-style: normal; }
   .sticky-price b { font-size: 19px; }
   .sticky-cta > .btn { padding: 12px; font-size: 13px; }
 }
+
+/* ---------- Free-trial price display ---------- */
+.price-regular { margin: 0; color: #bcb4b8; font-size: 18px; font-weight: 600; line-height: 1.4; }
+.price-regular s { text-decoration: line-through solid 2px #ff8a60; }
+.plan-billing { min-height: 82px; }
+.price-then { color: var(--text); font-size: 15px; line-height: 1.5; text-wrap: balance; }
+.sticky-price small { white-space: normal; }
+
+@media (max-width: 380px) {
+  .plan-card .price-amount { font-size: 60px; }
+}

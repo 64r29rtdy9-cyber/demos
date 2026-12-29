@@ -26,6 +26,9 @@ const CHECKOUT_PLUS_ANNUAL = "#checkout";
     document.querySelectorAll(".plan-card [data-monthly]").forEach(function (el) {
       el.textContent = el.getAttribute("data-" + period);
     });
+    document.querySelectorAll("[data-sticky-monthly]").forEach(function (el) {
+      el.textContent = el.getAttribute("data-sticky-" + period);
+    });
     document.querySelectorAll("[data-billing]").forEach(function (el) {
       el.hidden = el.getAttribute("data-billing") !== period;
     });
@@ -36,8 +39,8 @@ const CHECKOUT_PLUS_ANNUAL = "#checkout";
     var status = document.getElementById("billingStatus");
     if (status && announce) {
       status.textContent = period === "annual"
-        ? "Showing annual pricing. Basic $399 per year. Plus $899 per year."
-        : "Showing monthly pricing. Basic $39.99 per month. Plus $89.99 per month.";
+        ? "Showing annual pricing. Both plans are $0.00 today. After your 7-day free trial, Basic is $399 per year and Plus is $899 per year."
+        : "Showing monthly pricing. Both plans are $0.00 today. After your 7-day free trial, Basic is $39.99 per month and Plus is $89.99 per month.";
     }
   };
   billingButtons.forEach(function (button) {
