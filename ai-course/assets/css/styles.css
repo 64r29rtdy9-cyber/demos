@@ -487,3 +487,6 @@ em { font-style: normal; }
   .phone-left .phone-ui { right: 8vw; }
   .phone-right .phone-ui { left: 8vw; }
 }
+
+/* Looping scene videos */
+video.scene-img { object-fit: cover; pointer-events: none; }
