@@ -781,3 +781,20 @@ em { font-style: normal; }
   .hero-photo-left { margin-right: -48px; transform: rotate(-6deg) translateY(22px); }
   .hero-photo-right { margin-left: -48px; transform: rotate(6deg) translateY(22px); }
 }
+
+/* Course content license notices */
+.course-copyright-notice {
+  display: flex; align-items: flex-start; gap: 12px;
+  box-sizing: border-box; width: 100%; max-width: 960px;
+  margin: 24px auto 0; padding: 14px 18px;
+  background: var(--surface); border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm); text-align: left;
+  color: #cfc7ca; font-size: 14px; line-height: 1.6;
+}
+.course-copyright-notice svg { flex: none; margin-top: 2px; color: #ff9a6b; }
+.course-copyright-notice p { margin: 0; min-width: 0; font-size: inherit; line-height: inherit; color: inherit; overflow-wrap: anywhere; }
+.footer-terms { margin: 0; max-width: 760px; color: var(--muted); font-size: 13.5px; line-height: 1.6; overflow-wrap: anywhere; }
+.footer-terms strong { color: var(--text); font-weight: 600; }
+@media (max-width: 759px) {
+  .course-copyright-notice { max-width: 460px; margin-top: 20px; padding: 13px 14px; gap: 10px; font-size: 14px; }
+}
