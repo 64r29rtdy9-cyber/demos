@@ -1,5 +1,5 @@
 /* =========================================================
-   AI Growth Blueprint — scripts
+   Faceless AI Video Lab — scripts
    ========================================================= */
 
 /* PLACEHOLDER: CHECKOUT LINK — change this ONE value.

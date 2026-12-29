@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <!--
   =====================================================================
-  AI GROWTH BLUEPRINT — SALES PAGE
+  FACELESS AI VIDEO LAB — SALES PAGE
+  Course: making viral faceless AI videos for TikTok, YouTube Shorts
+  and Instagram Reels (historical POV moments, "what if" scenes,
+  AI mini-movies).
+
   PLACEHOLDERS TO REPLACE BEFORE LAUNCH (search for "PLACEHOLDER"):
 
-   1. COURSE NAME ....... "AI Growth Blueprint" (working title). Appears in
-                          <title>, meta tags, nav logo, hero, pricing, footer.
-   2. PRICE ............. $97 (PLACEHOLDER PRICE). See the pricing card
+   1. COURSE NAME ....... "Faceless AI Video Lab" (working title). Appears
+                          in <title>, meta tags, nav logo, hero, pricing,
+                          sticky bar and footer.
+   2. PRICE ............. $47 (PLACEHOLDER PRICE). See the pricing card
                           (.price-amount) and the sticky mobile bar.
    3. CHECKOUT LINK ..... defined ONCE in assets/js/main.js as
                           const CHECKOUT_URL = "#checkout";
@@ -14,37 +19,42 @@
                           constant. Replace "#checkout" with your Stripe /
                           Gumroad / Stan Store / etc. payment link.
    4. CREATOR NAME ...... "[Your Name]" in the About section and footer.
-   5. CREATOR PHOTO ..... the dashed avatar box in the About section.
+   5. CREATOR PHOTO ..... the dashed frame in the About section.
                           Swap in <img src="assets/img/creator.jpg" alt="...">.
    6. CREATOR BIO ....... the "[Add a short bio...]" text in the About section.
-   7. INTRO VIDEO ....... the ".video-frame" box in the hero. Replace the
-                          placeholder markup with a <video> or an embed
-                          <iframe> (YouTube / Vimeo / TikTok).
-   8. REVIEWS ........... the three dashed "Placeholder review" cards.
+   7. INTRO VIDEO ....... the center phone in the hero (.phone-main).
+                          Replace the placeholder screen with a vertical
+                          <video> (9:16) or an embed.
+   8. EXAMPLE CLIPS ..... the three vertical frames in "Video examples"
+                          ("Titanic POV", "Pompeii's last minute",
+                          "What if..."). Swap the CSS art for real clips:
+                          <video src="..." muted loop playsinline>.
+   9. REVIEWS ........... the three dashed "Placeholder review" cards.
                           Replace ONLY with real, permission-given reviews,
                           or delete the whole <section id="reviews">.
-   9. CONTACT EMAIL ..... "[your email]" in the FAQ and footer.
-  10. SOCIAL LINKS ...... footer TikTok / Instagram links (href="#").
-  11. GUARANTEE ......... optional refund-policy line under the pricing CTA.
+  10. CONTACT EMAIL ..... "[your email]" in the FAQ and footer.
+  11. SOCIAL LINKS ...... footer TikTok / Instagram / YouTube links (href="#").
+  12. GUARANTEE ......... optional refund-policy line under the pricing CTA.
+  13. ACCESS DETAILS .... FAQ answer about how students get the course.
 
-  Do not add invented testimonials, student counts, income claims, or
-  countdown timers.
+  Do not add invented testimonials, student counts, view counts,
+  earnings claims, or countdown timers.
   =====================================================================
 -->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>AI Growth Blueprint — Use AI to Scale Your Business</title>
-  <meta name="description" content="A practical online course that shows business owners how to use AI for content, customer service, lead follow-up, ads, and everyday work." />
-  <meta name="theme-color" content="#07080b" />
-  <meta property="og:title" content="AI Growth Blueprint — Use AI to Scale Your Business" />
-  <meta property="og:description" content="A practical course for business owners who want to use AI to save time and grow." />
+  <title>Faceless AI Video Lab — Make Viral AI Videos Without Showing Your Face</title>
+  <meta name="description" content="Learn to make cinematic, scroll-stopping AI videos for faceless TikTok, YouTube Shorts and Instagram Reels channels: niches, hooks, scripts, AI shots, voiceover, editing and growth." />
+  <meta name="theme-color" content="#07060a" />
+  <meta property="og:title" content="Faceless AI Video Lab — Make Viral AI Videos Without Showing Your Face" />
+  <meta property="og:description" content="A step-by-step course on making cinematic AI videos for faceless short-form channels." />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c8ff3d'/%3E%3Cpath d='M36 8 16 36h14l-2 20 20-28H34z' fill='%2307080b'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b1f'/%3E%3Cpath d='M26 18v28l22-14z' fill='%23fff'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
@@ -53,13 +63,14 @@
   <!-- ============ NAV ============ -->
   <header class="nav" id="top">
     <div class="container nav-inner">
-      <a class="logo" href="#top" aria-label="AI Growth Blueprint home">
+      <a class="logo" href="#top" aria-label="Faceless AI Video Lab home">
         <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M13.5 2 5 13.5h6L10 22l8.5-11.5h-6z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
         </span>
-        <span class="logo-text">AI Growth <em>Blueprint</em></span><!-- PLACEHOLDER: course name -->
+        <span class="logo-text">Faceless <em>AI Video Lab</em></span><!-- PLACEHOLDER: course name -->
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#examples">Examples</a>
         <a href="#learn">What you'll learn</a>
         <a href="#who">Who it's for</a>
         <a href="#about">About</a>
@@ -73,70 +84,141 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true">
-        <div class="orb orb-1"></div>
-        <div class="orb orb-2"></div>
-        <div class="grid-lines"></div>
+        <div class="spotlight"></div>
+        <div class="hero-glow"></div>
+        <div class="grain"></div>
       </div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="pill reveal"><span class="pill-dot"></span> Online course for business owners</p>
+          <p class="pill reveal"><span class="rec-dot" aria-hidden="true"></span> Faceless short-form video course</p>
           <h1 class="hero-title reveal">
-            Use <span class="accent">AI</span> to scale your business.<br />
-            <span class="hero-title-2">Without working more hours.</span>
+            Make <span class="accent">viral AI videos</span> without showing your face.
           </h1>
           <p class="hero-sub reveal">
-            The <strong>AI Growth Blueprint</strong> shows you, step by step, how to put AI to work on your content, customer replies, lead follow-up, and ads, so you get more done with the team you already have.
+            <strong>Faceless AI Video Lab</strong> shows you, step by step, how to turn ideas like <em>"You're the lookout on the Titanic"</em> into cinematic AI videos for TikTok, YouTube Shorts and Instagram Reels. No camera, no face, no film crew.
           </p>
           <div class="hero-actions reveal">
             <a class="btn btn-lg cta-checkout" href="#checkout" data-checkout>
               Get instant access
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#learn">See what's inside</a>
+            <a class="btn btn-ghost btn-lg" href="#examples">See the style</a>
           </div>
           <ul class="hero-checks reveal">
-            <li>No tech skills needed</li>
-            <li>Step-by-step lessons</li>
-            <li>Works on your phone or laptop</li>
+            <li>No camera or face needed</li>
+            <li>Beginner friendly</li>
+            <li>Built for TikTok, Shorts &amp; Reels</li>
           </ul>
         </div>
 
-        <!-- PLACEHOLDER: INTRO VIDEO. Replace this whole .video-frame with your video. -->
-        <div class="video-wrap reveal">
-          <div class="video-frame" role="img" aria-label="Intro video placeholder">
-            <div class="video-glow" aria-hidden="true"></div>
-            <button class="play-btn" type="button" aria-label="Play intro video (placeholder)" disabled>
-              <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-            </button>
-            <div class="video-caption">
-              <span class="tag">Placeholder</span>
-              <span>Your intro video goes here</span>
+        <!-- Hero phone mockups. Center phone = PLACEHOLDER: INTRO VIDEO -->
+        <div class="stage reveal" aria-label="Vertical video previews">
+          <div class="stage-strip stage-strip-top" aria-hidden="true"></div>
+
+          <div class="phone phone-side phone-left" aria-hidden="true">
+            <div class="phone-screen art art-pompeii">
+              <div class="letterbox letterbox-top"></div>
+              <div class="letterbox letterbox-bottom"></div>
+              <div class="phone-ui">
+                <span class="phone-label">Pompeii's last minute</span>
+              </div>
             </div>
           </div>
-          <div class="float-card float-card-1" aria-hidden="true">
-            <span class="float-icon">✍️</span>
-            <span><b>Content</b><small>Posts, captions, emails</small></span>
+
+          <div class="phone phone-main">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen art art-titanic" role="img" aria-label="Intro video placeholder">
+              <div class="letterbox letterbox-top"><span>REC ● 00:00:02</span><span>9:16</span></div>
+              <div class="letterbox letterbox-bottom"></div>
+              <button class="play-btn" type="button" aria-label="Play intro video (placeholder)" disabled>
+                <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              </button>
+              <div class="phone-caption">
+                <span class="cap-line">You're the lookout</span>
+                <span class="cap-line cap-accent">on the Titanic.</span>
+              </div>
+              <div class="phone-placeholder-note"><span class="tag">Placeholder</span> Intro video goes here</div>
+            </div>
           </div>
-          <div class="float-card float-card-2" aria-hidden="true">
-            <span class="float-icon">💬</span>
-            <span><b>Follow-up</b><small>Replies that don't slip</small></span>
+
+          <div class="phone phone-side phone-right" aria-hidden="true">
+            <div class="phone-screen art art-whatif">
+              <div class="letterbox letterbox-top"></div>
+              <div class="letterbox letterbox-bottom"></div>
+              <div class="phone-ui">
+                <span class="phone-label">What if…</span>
+              </div>
+            </div>
           </div>
+
+          <div class="stage-strip stage-strip-bottom" aria-hidden="true"></div>
         </div>
       </div>
     </section>
 
-    <!-- ============ TOOLS STRIP ============ -->
-    <section class="tools" aria-label="Tools covered">
+    <!-- ============ FILM STRIP DIVIDER ============ -->
+    <div class="filmstrip" aria-hidden="true">
+      <div class="filmstrip-track">
+        <span>Historical POV</span><span>What if…</span><span>AI mini-movies</span><span>Hooks in 2 seconds</span><span>Cinematic shots</span><span>Faceless channels</span>
+        <span>Historical POV</span><span>What if…</span><span>AI mini-movies</span><span>Hooks in 2 seconds</span><span>Cinematic shots</span><span>Faceless channels</span>
+      </div>
+    </div>
+
+    <!-- ============ VIDEO EXAMPLES ============ -->
+    <section class="section examples" id="examples">
       <div class="container">
-        <p class="tools-label">Built around everyday AI tools you can start using today</p>
-        <ul class="tools-list">
-          <li>ChatGPT</li>
-          <li>Claude</li>
-          <li>Gemini</li>
-          <li>Canva AI</li>
-          <li>Automation tools</li>
-          <li>AI chatbots</li>
-        </ul>
+        <div class="section-head reveal">
+          <p class="eyebrow">The style you'll learn</p>
+          <h2>Cinematic stories people <span class="accent">can't scroll past.</span></h2>
+          <p class="lead">Dramatic point-of-view moments, "what if" scenes and short AI mini-movies, all made without a camera or a face on screen.</p>
+        </div>
+        <!-- PLACEHOLDER: EXAMPLE CLIPS. Replace the CSS art in each .clip-screen with a real vertical clip. -->
+        <div class="clip-grid">
+          <figure class="clip reveal">
+            <div class="clip-frame">
+              <div class="clip-screen art art-titanic">
+                <div class="letterbox letterbox-top"><span>SCENE 01</span></div>
+                <div class="letterbox letterbox-bottom"></div>
+                <div class="clip-caption">
+                  <span class="cap-line">You're the lookout</span>
+                  <span class="cap-line cap-accent">on the Titanic.</span>
+                </div>
+                <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+              </div>
+            </div>
+            <figcaption><b>Titanic POV</b><span>Historical point of view · <span class="tag">Placeholder clip</span></span></figcaption>
+          </figure>
+
+          <figure class="clip reveal">
+            <div class="clip-frame">
+              <div class="clip-screen art art-pompeii">
+                <div class="letterbox letterbox-top"><span>SCENE 02</span></div>
+                <div class="letterbox letterbox-bottom"></div>
+                <div class="clip-caption">
+                  <span class="cap-line">The sky turns black</span>
+                  <span class="cap-line cap-accent">over Pompeii.</span>
+                </div>
+                <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+              </div>
+            </div>
+            <figcaption><b>Pompeii's last minute</b><span>Dramatic history · <span class="tag">Placeholder clip</span></span></figcaption>
+          </figure>
+
+          <figure class="clip reveal">
+            <div class="clip-frame">
+              <div class="clip-screen art art-whatif">
+                <div class="letterbox letterbox-top"><span>SCENE 03</span></div>
+                <div class="letterbox letterbox-bottom"></div>
+                <div class="clip-caption">
+                  <span class="cap-line">What if you woke up</span>
+                  <span class="cap-line cap-accent">in ancient Rome?</span>
+                </div>
+                <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+              </div>
+            </div>
+            <figcaption><b>What if...</b><span>Alternate-history scenes · <span class="tag">Placeholder clip</span></span></figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -145,29 +227,29 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Why this course</p>
-          <h2>Stop guessing. Start using AI <span class="accent">the right way.</span></h2>
-          <p class="lead">Most owners have tried AI once, got a generic answer, and gave up. This course gives you a clear system you can actually use in your business.</p>
+          <h2>A clear system for making <span class="accent">scroll-stopping AI videos.</span></h2>
+          <p class="lead">Most people generate a few cool AI clips and post them with no story, no hook and no plan. This course walks you through the whole process, from idea to finished video to growing the channel.</p>
         </div>
         <div class="benefit-grid">
           <article class="benefit reveal">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <h3>Get hours back every week</h3>
-            <p>Hand off repetitive writing, replies, and planning to AI so you can focus on customers and sales.</p>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.2-3.8 4-5.8 7.5-5.8s6.3 2 7.5 5.8"/><path d="M3 3l18 18"/></svg></div>
+            <h3>Never show your face</h3>
+            <p>Build a channel around stories, visuals and voice, so you can create without being on camera.</p>
+          </article>
+          <article class="benefit reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+            <h3>Hooks that stop the scroll</h3>
+            <p>Learn how to open a video so people stop in the first two seconds instead of swiping past.</p>
+          </article>
+          <article class="benefit reveal">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 15h18M7 5v14M17 5v14"/></svg></div>
+            <h3>Consistent cinematic shots</h3>
+            <p>Keep characters, locations and style looking the same from shot to shot, so your videos feel like real mini-movies.</p>
           </article>
           <article class="benefit reveal">
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/></svg></div>
-            <h3>Show up consistently</h3>
-            <p>Plan a month of posts, captions, and emails in one sitting, in your own voice.</p>
-          </article>
-          <article class="benefit reveal">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.9A8 8 0 1 1 21 12z"/></svg></div>
-            <h3>Reply faster to leads</h3>
-            <p>Set up quick, personal follow-ups so fewer inquiries go cold while you're busy working.</p>
-          </article>
-          <article class="benefit reveal">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
-            <h3>No tech background needed</h3>
-            <p>Every lesson is plain English with copy-and-paste prompts. If you can send a text, you can do this.</p>
+            <h3>Grow with a plan</h3>
+            <p>Use your analytics to see what works, post consistently, and learn the real ways faceless channels can earn.</p>
           </article>
         </div>
       </div>
@@ -178,78 +260,102 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">What you'll learn</p>
-          <h2>6 modules. <span class="accent">Real workflows</span> you can use this week.</h2>
+          <h2>8 modules. <span class="accent">Idea to upload</span> to growing channel.</h2>
         </div>
         <ol class="module-list">
           <li class="module reveal">
             <div class="module-num">01</div>
             <div class="module-body">
-              <h3>AI Foundations for Business Owners</h3>
-              <p>Understand what tools like ChatGPT, Claude, and Gemini are good at (and where they get things wrong), and set up your accounts safely.</p>
+              <h3>Finding Viral Faceless Niches and Story Ideas</h3>
+              <p>Pick a niche you can post in for months, and build a bank of story ideas people already love to watch.</p>
               <ul class="module-points">
-                <li>The prompt formula: role + task + context + format</li>
-                <li>What never to paste into an AI tool (customer data, passwords)</li>
-                <li>How to fact-check AI output before it goes out</li>
+                <li>Spot faceless formats that work: historical POV, "what if", mini-movies, mysteries</li>
+                <li>Research what's getting attention on TikTok, Shorts and Reels without copying anyone</li>
+                <li>Turn one niche into 30 story ideas with a simple idea template</li>
               </ul>
             </div>
           </li>
           <li class="module reveal">
             <div class="module-num">02</div>
             <div class="module-body">
-              <h3>AI Content Creation</h3>
-              <p>Turn one idea into a week of social posts, captions, emails, and blog content that still sounds like you.</p>
+              <h3>Writing Hooks That Stop the Scroll in the First 2 Seconds</h3>
+              <p>The opening line and first shot decide whether someone keeps watching. Learn to write both on purpose.</p>
               <ul class="module-points">
-                <li>Build a "brand voice" guide AI can follow</li>
-                <li>A 30-day content calendar prompt</li>
-                <li>Short-form video hooks and scripts for TikTok and Reels</li>
+                <li>Hook formulas like "You're the lookout on the Titanic…"</li>
+                <li>Match the first visual to the first line so they hit together</li>
+                <li>Write 5 hook variations for every video and pick the strongest</li>
               </ul>
             </div>
           </li>
           <li class="module reveal">
             <div class="module-num">03</div>
             <div class="module-body">
-              <h3>Customer-Service Chatbots</h3>
-              <p>Plan and set up an AI assistant that answers common questions about hours, pricing, services, and booking, and hands off to you when needed.</p>
+              <h3>Scripting Short Cinematic Stories</h3>
+              <p>Turn an idea into a tight 20 to 60 second story with tension, a turn and a payoff.</p>
               <ul class="module-points">
-                <li>Write the FAQ knowledge base your bot answers from</li>
-                <li>Set rules for when the bot should pass a chat to a human</li>
-                <li>Test replies before customers ever see them</li>
+                <li>A simple story structure for short videos: setup, rising tension, twist, ending</li>
+                <li>Break a script into a shot list with scene descriptions</li>
+                <li>Use AI to draft and tighten scripts while keeping your own voice</li>
               </ul>
             </div>
           </li>
           <li class="module reveal">
             <div class="module-num">04</div>
             <div class="module-body">
-              <h3>Automating Lead Follow-Up</h3>
-              <p>Build a simple follow-up flow so every inquiry gets a fast, personal response, even when you're on a job.</p>
+              <h3>Generating Consistent AI Shots and Characters</h3>
+              <p>Create the images and animate them with image-to-video tools like Higgsfield, Kling, Seedance and Runway.</p>
               <ul class="module-points">
-                <li>Draft reply templates for quotes, bookings, and "just checking in"</li>
-                <li>Connect forms, email, and a spreadsheet with no-code automation</li>
-                <li>A 3-touch follow-up sequence you can customize</li>
+                <li>Write prompts for camera angle, lighting, lens and mood</li>
+                <li>Keep the same character and setting across shots with reference images</li>
+                <li>Choose the right tool for each shot and fix clips that come out wrong</li>
               </ul>
             </div>
           </li>
           <li class="module reveal">
             <div class="module-num">05</div>
             <div class="module-body">
-              <h3>AI Ad Creatives</h3>
-              <p>Create ad copy, headlines, and image ideas for Facebook, Instagram, and Google, then test variations quickly.</p>
+              <h3>AI Voiceover, Music and Sound Design</h3>
+              <p>Sound is half the feeling of a cinematic video. Give your stories a voice and a soundtrack.</p>
               <ul class="module-points">
-                <li>Write 10 headline variations from one offer</li>
-                <li>Generate image and video concepts for your ads</li>
-                <li>Review ad results and ask AI what to test next</li>
+                <li>Pick and direct an AI voice that fits the story</li>
+                <li>Add music that builds tension without drowning out the narration</li>
+                <li>Layer sound effects like wind, water, crowds and impacts</li>
               </ul>
             </div>
           </li>
           <li class="module reveal">
             <div class="module-num">06</div>
             <div class="module-body">
-              <h3>Everyday AI Workflows</h3>
-              <p>Use AI for the daily admin that eats your time: emails, proposals, meeting notes, SOPs, and planning.</p>
+              <h3>Editing for Retention</h3>
+              <p>Edit so viewers stay to the end: pacing, cuts, captions and the final frame.</p>
               <ul class="module-points">
-                <li>Turn rough notes into clean proposals and quotes</li>
-                <li>Write simple step-by-step procedures for your team</li>
-                <li>Build your personal "AI assistant" prompt library</li>
+                <li>Cut on the beat and trim every second that doesn't move the story</li>
+                <li>Style bold, readable captions for phone screens</li>
+                <li>Use letterbox, color grading and transitions for a film look</li>
+              </ul>
+            </div>
+          </li>
+          <li class="module reveal">
+            <div class="module-num">07</div>
+            <div class="module-body">
+              <h3>Posting, Analytics and Growing the Channel</h3>
+              <p>Publish the right way, read what your numbers tell you, and improve with every upload.</p>
+              <ul class="module-points">
+                <li>Titles, captions, hashtags and cover frames for each platform</li>
+                <li>Read watch time, retention graphs and swipe-away points</li>
+                <li>Build a posting schedule you can actually keep</li>
+              </ul>
+            </div>
+          </li>
+          <li class="module reveal">
+            <div class="module-num">08</div>
+            <div class="module-body">
+              <h3>Monetization Paths</h3>
+              <p>Understand the real ways creators earn from short-form video, and what each one requires.</p>
+              <ul class="module-points">
+                <li>Platform creator programs and their eligibility rules</li>
+                <li>Brand deals and sponsored videos</li>
+                <li>Selling AI videos as a service to businesses</li>
               </ul>
             </div>
           </li>
@@ -262,26 +368,26 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Is this for you?</p>
-          <h2>Made for owners who want to <span class="accent">work smarter.</span></h2>
+          <h2>Made for creators who want to tell stories <span class="accent">without being on camera.</span></h2>
         </div>
         <div class="who-grid">
           <div class="who-card who-yes reveal">
             <h3><span class="who-badge yes" aria-hidden="true">✓</span> This is for you if…</h3>
             <ul>
-              <li>You run a small business, side hustle, or local service company</li>
-              <li>You're spending too many hours on content, emails, and follow-ups</li>
-              <li>You've heard about AI but don't know where to start</li>
-              <li>You want practical steps, not theory</li>
-              <li>You're willing to spend a little time each week putting it into practice</li>
+              <li>You want to grow a faceless TikTok, YouTube Shorts or Reels channel</li>
+              <li>You love cinematic stories, history and "what if" ideas</li>
+              <li>You don't want to show your face or buy camera gear</li>
+              <li>You've tried AI video tools but your clips don't feel like a story yet</li>
+              <li>You're willing to practice and post consistently</li>
             </ul>
           </div>
           <div class="who-card who-no reveal">
             <h3><span class="who-badge no" aria-hidden="true">✕</span> This is not for you if…</h3>
             <ul>
-              <li>You're looking for a "get rich quick" shortcut</li>
-              <li>You want someone to do all the work for you</li>
-              <li>You're an advanced AI developer looking for coding tutorials</li>
-              <li>You won't try the prompts and workflows yourself</li>
+              <li>You're looking for guaranteed views or overnight income</li>
+              <li>You want someone to make and post every video for you</li>
+              <li>You won't try making videos yourself</li>
+              <li>You only want to appear on camera as a personal brand</li>
             </ul>
           </div>
         </div>
@@ -302,8 +408,8 @@
           <p class="eyebrow">Meet your instructor</p>
           <h2>Hi, I'm <span class="accent">[Your Name]</span>.</h2><!-- PLACEHOLDER: creator name -->
           <!-- PLACEHOLDER: creator bio -->
-          <p class="lead">[Add a short bio here: who you are, what you do, and why you created this course. Two or three sentences works best.]</p>
-          <p>[Add a second paragraph about how you use AI in your own work or business, and what students will get from learning with you.]</p>
+          <p class="lead">[Add a short bio here: who you are, the AI videos you've made, and why you created this course. Two or three sentences works best.]</p>
+          <p>[Add a second paragraph about the faceless videos or channels you've worked on, and what students will get from learning with you.]</p>
           <a class="btn cta-checkout" href="#checkout" data-checkout>Join the course</a>
         </div>
       </div>
@@ -322,17 +428,17 @@
           <figure class="review reveal">
             <span class="tag">Placeholder review</span>
             <blockquote>[Real student review goes here]</blockquote>
-            <figcaption>[Student name] · [Business type]</figcaption>
+            <figcaption>[Student name] · [Channel type]</figcaption>
           </figure>
           <figure class="review reveal">
             <span class="tag">Placeholder review</span>
             <blockquote>[Real student review goes here]</blockquote>
-            <figcaption>[Student name] · [Business type]</figcaption>
+            <figcaption>[Student name] · [Channel type]</figcaption>
           </figure>
           <figure class="review reveal">
             <span class="tag">Placeholder review</span>
             <blockquote>[Real student review goes here]</blockquote>
-            <figcaption>[Student name] · [Business type]</figcaption>
+            <figcaption>[Student name] · [Channel type]</figcaption>
           </figure>
         </div>
       </div>
@@ -347,17 +453,18 @@
         </div>
         <div class="price-card reveal">
           <div class="price-glow" aria-hidden="true"></div>
-          <p class="price-name">AI Growth Blueprint</p><!-- PLACEHOLDER: course name -->
+          <div class="price-strip" aria-hidden="true"></div>
+          <p class="price-name">Faceless AI Video Lab</p><!-- PLACEHOLDER: course name -->
           <p class="price-line">
-            <!-- PLACEHOLDER PRICE: $97 — change the amount below and in the sticky mobile bar -->
-            <span class="price-amount">$97</span>
+            <!-- PLACEHOLDER PRICE: $47 — change the amount below and in the sticky mobile bar -->
+            <span class="price-amount">$47</span>
             <span class="price-note">one-time payment</span>
           </p>
           <ul class="price-list">
-            <li>All 6 modules, step by step</li>
-            <li>Copy-and-paste prompt library</li>
-            <li>Content calendar and follow-up templates</li>
-            <li>Chatbot setup checklist</li>
+            <li>All 8 modules, from idea to monetization</li>
+            <li>Hook formulas and script templates</li>
+            <li>Prompt guides for consistent AI shots and characters</li>
+            <li>Editing, caption and posting checklists</li>
             <li>Learn at your own pace</li>
           </ul>
           <a class="btn btn-lg btn-block cta-checkout" href="#checkout" data-checkout>
@@ -379,24 +486,28 @@
         </div>
         <div class="accordion reveal">
           <details class="faq-item">
-            <summary>Do I need any tech or AI experience?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>No. The course starts from the basics and walks you through every step in plain English, with prompts you can copy and paste.</p></div>
+            <summary>Do I really never have to show my face?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Right. The course is built around faceless videos: AI visuals, narration, captions, music and sound. You never need to be on camera.</p></div>
           </details>
           <details class="faq-item">
-            <summary>What kind of business is this for?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>It's built for small business owners, local service businesses, online sellers, coaches, and side hustlers. The workflows can be adapted to almost any industry.</p></div>
+            <summary>Do I need video editing or AI experience?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No. Each module starts from the basics and walks you through the steps, from finding an idea to exporting and posting the finished video.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What tools will I use?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Image and image-to-video tools such as Higgsfield, Kling, Seedance and Runway, plus AI voice tools and a video editor. Tools change quickly, so the lessons focus on the process that works across them.</p></div>
           </details>
           <details class="faq-item">
             <summary>Do I have to pay for AI tools?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Many of the tools covered have free versions that are enough to get started. Some advanced features or automation tools may have their own paid plans, and the lessons point out when that's the case.</p></div>
+            <div class="faq-answer"><p>Some tools have free plans or trials that are enough to start. Generating lots of video usually uses paid credits, and the lessons point out when that applies. Tool costs are separate from the course.</p></div>
           </details>
           <details class="faq-item">
-            <summary>How much time does it take?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>You can go at your own pace. Most lessons are short and focused on one task, so you can watch one and apply it right away.</p></div>
+            <summary>Will my videos go viral?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>No course can promise that. You'll learn the skills that give your videos a better chance, like strong hooks, clear stories and good pacing, but results depend on your ideas, consistency and the platforms.</p></div>
           </details>
           <details class="faq-item">
             <summary>How do I access the course after I enroll?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>[Add access details here, e.g. "You'll get an email with your login link right after checkout."]</p></div>
+            <div class="faq-answer"><p>[Add access details here, e.g. "You'll get an email with your login link right after checkout."]</p><!-- PLACEHOLDER: access details --></div>
           </details>
           <details class="faq-item">
             <summary>What if I have a question?<span class="faq-icon" aria-hidden="true"></span></summary>
@@ -410,12 +521,15 @@
     <section class="section final-cta">
       <div class="container">
         <div class="final-box reveal">
-          <h2>Ready to put AI to work <span class="accent">in your business?</span></h2>
-          <p>Get the AI Growth Blueprint and start building your AI workflows this week.</p>
+          <div class="final-strip final-strip-top" aria-hidden="true"></div>
+          <p class="eyebrow">Your first scene starts here</p>
+          <h2>Ready to make AI videos <span class="accent">people can't scroll past?</span></h2>
+          <p>Join Faceless AI Video Lab and learn to create cinematic, faceless videos for TikTok, Shorts and Reels.</p>
           <a class="btn btn-lg cta-checkout" href="#checkout" data-checkout>
             Get instant access
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
+          <div class="final-strip final-strip-bottom" aria-hidden="true"></div>
         </div>
       </div>
     </section>
@@ -425,26 +539,27 @@
   <footer class="footer">
     <div class="container footer-inner">
       <a class="logo" href="#top">
-        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M13.5 2 5 13.5h6L10 22l8.5-11.5h-6z" fill="currentColor"/></svg></span>
-        <span class="logo-text">AI Growth <em>Blueprint</em></span>
+        <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+        <span class="logo-text">Faceless <em>AI Video Lab</em></span>
       </a>
       <div class="footer-links">
         <!-- PLACEHOLDER: social links -->
         <a href="#">TikTok</a>
         <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
         <a href="mailto:[your email]">Contact</a><!-- PLACEHOLDER: contact email -->
       </div>
-      <p class="footer-copy">© <span id="year">2026</span> AI Growth Blueprint · Created by [Your Name]</p><!-- PLACEHOLDER: creator name -->
-      <p class="footer-disclaimer">Results vary. This course teaches skills and workflows; it does not guarantee any specific income or business outcome.</p>
+      <p class="footer-copy">© <span id="year">2026</span> Faceless AI Video Lab · Created by [Your Name]</p><!-- PLACEHOLDER: creator name -->
+      <p class="footer-disclaimer">Results vary. This course teaches skills and workflows for making and growing short-form videos; it does not guarantee views, followers, income or any specific result. AI tool names are used only to describe tools covered and do not imply endorsement.</p>
     </div>
   </footer>
 
   <!-- ============ STICKY MOBILE CTA ============ -->
   <div class="sticky-cta" id="stickyCta" aria-hidden="true">
     <div class="sticky-price">
-      <!-- PLACEHOLDER PRICE: $97 -->
-      <b>$97</b>
-      <small>AI Growth Blueprint</small>
+      <!-- PLACEHOLDER PRICE: $47 -->
+      <b>$47</b>
+      <small>Faceless AI Video Lab</small>
     </div>
     <a class="btn cta-checkout" href="#checkout" data-checkout tabindex="-1">Enroll now</a>
   </div>
