@@ -22,13 +22,16 @@
    5. CREATOR PHOTO ..... the dashed frame in the About section.
                           Swap in <img src="assets/img/creator.jpg" alt="...">.
    6. CREATOR BIO ....... the "[Add a short bio...]" text in the About section.
-   7. INTRO VIDEO ....... the center phone in the hero (.phone-main).
-                          Replace the placeholder screen with a vertical
-                          <video> (9:16) or an embed.
+   7. HERO STILLS ...... the three phones in the hero now show AI-generated
+                          still images from assets/img/ (center .phone-main =
+                          Titanic POV; sides = Pompeii and What if). Optional:
+                          replace any still with a vertical <video> (9:16).
    8. EXAMPLE CLIPS ..... the three vertical frames in "Video examples"
                           ("Titanic POV", "Pompeii's last minute",
-                          "What if..."). Swap the CSS art for real clips:
-                          <video src="..." muted loop playsinline>.
+                          "What if the Moon got 10x closer?") now show the
+                          same AI-generated still images. Real video clips
+                          can still replace these stills:
+                          <video src="..." poster="..." muted loop playsinline>.
    9. REVIEWS ........... the three dashed "Placeholder review" cards.
                           Replace ONLY with real, permission-given reviews,
                           or delete the whole <section id="reviews">.
@@ -52,10 +55,11 @@
   <meta property="og:description" content="A step-by-step course on making cinematic AI videos for faceless short-form channels." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b1f'/%3E%3Cpath d='M26 18v28l22-14z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="preload" as="image" href="assets/img/titanic-pov.webp" type="image/webp" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-stills" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -111,12 +115,13 @@
           </ul>
         </div>
 
-        <!-- Hero phone mockups. Center phone = PLACEHOLDER: INTRO VIDEO -->
+        <!-- Hero phone mockups showing AI-generated stills. Real video clips can replace the stills. -->
         <div class="stage reveal" aria-label="Vertical video previews">
           <div class="stage-strip stage-strip-top" aria-hidden="true"></div>
 
-          <div class="phone phone-side phone-left" aria-hidden="true">
+          <div class="phone phone-side phone-left">
             <div class="phone-screen art art-pompeii">
+              <img class="scene-img" src="assets/img/pompeii.webp" alt="Residents of ancient Pompeii flee down a colonnaded street as a volcano erupts, filling the sky with fire, ash and falling rocks" width="720" height="1280" loading="eager" decoding="async" />
               <div class="letterbox letterbox-top"></div>
               <div class="letterbox letterbox-bottom"></div>
               <div class="phone-ui">
@@ -127,26 +132,27 @@
 
           <div class="phone phone-main">
             <div class="phone-notch" aria-hidden="true"></div>
-            <div class="phone-screen art art-titanic" role="img" aria-label="Intro video placeholder">
+            <div class="phone-screen art art-titanic">
+              <img class="scene-img" src="assets/img/titanic-pov.webp" alt="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky" width="720" height="1280" fetchpriority="high" decoding="async" />
               <div class="letterbox letterbox-top"><span>REC ● 00:00:02</span><span>9:16</span></div>
               <div class="letterbox letterbox-bottom"></div>
-              <button class="play-btn" type="button" aria-label="Play intro video (placeholder)" disabled>
+              <button class="play-btn" type="button" aria-label="Titanic POV preview image" disabled>
                 <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
               </button>
               <div class="phone-caption">
                 <span class="cap-line">You're the lookout</span>
                 <span class="cap-line cap-accent">on the Titanic.</span>
               </div>
-              <div class="phone-placeholder-note"><span class="tag">Placeholder</span> Intro video goes here</div>
             </div>
           </div>
 
-          <div class="phone phone-side phone-right" aria-hidden="true">
+          <div class="phone phone-side phone-right">
             <div class="phone-screen art art-whatif">
+              <img class="scene-img" src="assets/img/what-if-moon.webp" alt="A person on a rooftop watches giant waves surge through a city skyline beneath an enormous moon" width="720" height="1280" loading="eager" decoding="async" />
               <div class="letterbox letterbox-top"></div>
               <div class="letterbox letterbox-bottom"></div>
               <div class="phone-ui">
-                <span class="phone-label">What if…</span>
+                <span class="phone-label">What if the Moon got 10x closer?</span>
               </div>
             </div>
           </div>
@@ -172,11 +178,12 @@
           <h2>Cinematic stories people <span class="accent">can't scroll past.</span></h2>
           <p class="lead">Dramatic point-of-view moments, "what if" scenes and short AI mini-movies, all made without a camera or a face on screen.</p>
         </div>
-        <!-- PLACEHOLDER: EXAMPLE CLIPS. Replace the CSS art in each .clip-screen with a real vertical clip. -->
+        <!-- Example clips: each .clip-screen shows an AI-generated still. Replace the still with a real vertical video clip if available. -->
         <div class="clip-grid">
           <figure class="clip reveal">
             <div class="clip-frame">
               <div class="clip-screen art art-titanic">
+                <img class="scene-img" src="assets/img/titanic-pov.webp" alt="Nighttime view from the Titanic's lookout: a frosted gloved hand grips the railing as the lit ship approaches a towering iceberg under a starry sky" width="720" height="1280" loading="lazy" decoding="async" />
                 <div class="letterbox letterbox-top"><span>SCENE 01</span></div>
                 <div class="letterbox letterbox-bottom"></div>
                 <div class="clip-caption">
@@ -186,12 +193,13 @@
                 <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
               </div>
             </div>
-            <figcaption><b>Titanic POV</b><span>Historical point of view · <span class="tag">Placeholder clip</span></span></figcaption>
+            <figcaption><b>Titanic POV</b><span>Historical point of view</span></figcaption>
           </figure>
 
           <figure class="clip reveal">
             <div class="clip-frame">
               <div class="clip-screen art art-pompeii">
+                <img class="scene-img" src="assets/img/pompeii.webp" alt="Residents of ancient Pompeii flee down a colonnaded street as a volcano erupts, filling the sky with fire, ash and falling rocks" width="720" height="1280" loading="lazy" decoding="async" />
                 <div class="letterbox letterbox-top"><span>SCENE 02</span></div>
                 <div class="letterbox letterbox-bottom"></div>
                 <div class="clip-caption">
@@ -201,22 +209,23 @@
                 <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
               </div>
             </div>
-            <figcaption><b>Pompeii's last minute</b><span>Dramatic history · <span class="tag">Placeholder clip</span></span></figcaption>
+            <figcaption><b>Pompeii's last minute</b><span>Dramatic history</span></figcaption>
           </figure>
 
           <figure class="clip reveal">
             <div class="clip-frame">
               <div class="clip-screen art art-whatif">
+                <img class="scene-img" src="assets/img/what-if-moon.webp" alt="A person on a rooftop watches giant waves surge through a city skyline beneath an enormous moon" width="720" height="1280" loading="lazy" decoding="async" />
                 <div class="letterbox letterbox-top"><span>SCENE 03</span></div>
                 <div class="letterbox letterbox-bottom"></div>
                 <div class="clip-caption">
-                  <span class="cap-line">What if you woke up</span>
-                  <span class="cap-line cap-accent">in ancient Rome?</span>
+                  <span class="cap-line">What if the Moon got</span>
+                  <span class="cap-line cap-accent">10x closer?</span>
                 </div>
                 <span class="clip-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
               </div>
             </div>
-            <figcaption><b>What if...</b><span>Alternate-history scenes · <span class="tag">Placeholder clip</span></span></figcaption>
+            <figcaption><b>What if the Moon got closer?</b><span>"What if" scenes</span></figcaption>
           </figure>
         </div>
       </div>

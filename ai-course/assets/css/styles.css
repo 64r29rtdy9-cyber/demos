@@ -170,51 +170,13 @@ em { font-style: normal; }
 .phone-main .phone-screen { border-radius: 29px; }
 .phone-side .phone-screen { border-radius: 24px; }
 
-/* CSS gradient "scene" art */
-.art::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0.15), transparent 30%, transparent 55%, rgba(0,0,0,0.75)); }
-.art-titanic {
-  background:
-    radial-gradient(2px 2px at 20% 12%, #fff, transparent 60%),
-    radial-gradient(1.5px 1.5px at 70% 8%, #fff, transparent 60%),
-    radial-gradient(1.5px 1.5px at 45% 20%, #dfe9ff, transparent 60%),
-    radial-gradient(2px 2px at 85% 22%, #fff, transparent 60%),
-    radial-gradient(1px 1px at 30% 28%, #fff, transparent 60%),
-    radial-gradient(1.5px 1.5px at 60% 30%, #fff, transparent 60%),
-    linear-gradient(180deg, #05081a 0%, #0b1433 30%, #1a2a55 46%, #0a1a33 50%, #04101f 70%, #02060d 100%);
-}
-.art-titanic::before {
-  content: ""; position: absolute; left: -10%; right: -10%; bottom: 22%; height: 34%;
-  background:
-    linear-gradient(180deg, rgba(255,255,255,0.0), rgba(120,170,220,0.12)),
-    linear-gradient(100deg, transparent 0 18%, #0b0d12 18% 20%, #15181f 20% 62%, #0b0d12 62% 64%, transparent 64%),
-    linear-gradient(180deg, transparent 40%, #1d2129 40% 70%, transparent 70%);
-  clip-path: polygon(12% 55%, 20% 30%, 26% 30%, 27% 8%, 31% 8%, 32% 30%, 36% 30%, 37% 12%, 40% 12%, 41% 30%, 46% 30%, 47% 16%, 50% 16%, 51% 30%, 80% 42%, 92% 70%, 88% 100%, 14% 100%);
-  opacity: 0.95;
-}
-.art-pompeii {
-  background:
-    radial-gradient(80% 40% at 50% 38%, rgba(255, 140, 40, 0.85), rgba(255, 70, 20, 0.35) 40%, transparent 70%),
-    radial-gradient(60% 35% at 50% 20%, rgba(60, 40, 40, 0.9), transparent 70%),
-    linear-gradient(180deg, #1a0c0a 0%, #3a140c 30%, #6b2410 48%, #2a0f0a 62%, #120807 100%);
-}
-.art-pompeii::before {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 42%;
-  background: #0a0505;
-  clip-path: polygon(0 100%, 0 62%, 8% 62%, 8% 48%, 16% 48%, 16% 66%, 24% 66%, 24% 40%, 30% 40%, 30% 30%, 36% 30%, 36% 44%, 44% 44%, 44% 58%, 52% 58%, 52% 36%, 58% 36%, 58% 50%, 66% 50%, 66% 28%, 70% 20%, 74% 28%, 74% 54%, 82% 54%, 82% 44%, 90% 44%, 90% 60%, 100% 60%, 100% 100%);
-}
-.art-whatif {
-  background:
-    radial-gradient(70% 35% at 50% 30%, rgba(255, 190, 110, 0.55), transparent 70%),
-    linear-gradient(180deg, #1b1030 0%, #3a1d4a 28%, #7a3a4a 46%, #c4703a 54%, #3a1f22 70%, #120a10 100%);
-}
-.art-whatif::before {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 46%;
-  background: #0c0710;
-  clip-path: polygon(0 100%, 0 70%, 6% 70%, 6% 40%, 10% 40%, 10% 34%, 14% 34%, 14% 40%, 18% 40%, 18% 70%, 26% 70%, 26% 52%, 34% 52%, 34% 30%, 38% 30%, 40% 22%, 42% 30%, 46% 30%, 46% 52%, 54% 52%, 54% 70%, 60% 70%, 60% 46%, 66% 46%, 66% 38%, 70% 38%, 70% 46%, 76% 46%, 76% 70%, 84% 70%, 84% 56%, 92% 56%, 92% 66%, 100% 66%, 100% 100%);
-}
+/* Video stills with a subtle gradient for readable captions */
+.art { isolation: isolate; background: #0b0a0d; }
+.scene-img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.art::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,0.25) 0%, transparent 20%, transparent 55%, rgba(0,0,0,0.45) 78%, rgba(0,0,0,0.7) 100%); }
 
-.letterbox { position: absolute; left: 0; right: 0; height: 9%; background: #000; z-index: 2; }
-.letterbox-top { top: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; color: rgba(255,255,255,0.75); }
+.letterbox { position: absolute; left: 0; right: 0; height: 9%; background: transparent; z-index: 2; pointer-events: none; }
+.letterbox-top { top: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 12px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: 0.12em; color: rgba(255,255,255,0.85); text-shadow: 0 1px 4px rgba(0,0,0,0.8); }
 .phone-main .letterbox-top { padding-top: 10px; height: 12%; }
 .letterbox-bottom { bottom: 0; }
 
@@ -241,13 +203,10 @@ em { font-style: normal; }
 .cap-accent { background: var(--accent); }
 .clip-caption .cap-line { font-size: clamp(15px, 4.4vw, 19px); }
 
-.phone-placeholder-note {
-  position: absolute; left: 0; right: 0; bottom: 10.5%; z-index: 3;
-  display: flex; align-items: center; justify-content: center; gap: 6px;
-  font-size: 10.5px; color: rgba(255,255,255,0.8);
-}
-.phone-ui { position: absolute; left: 10px; right: 10px; bottom: 13%; z-index: 3; text-align: center; }
-.phone-label { font-family: var(--font-display); font-size: 15px; text-transform: uppercase; letter-spacing: 0.03em; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.8); }
+.phone-ui { position: absolute; left: 10px; right: 10px; bottom: 8%; z-index: 3; text-align: center; }
+.phone-left .phone-ui { left: 7px; right: 44px; }
+.phone-right .phone-ui { left: 44px; right: 7px; }
+.phone-label { display: inline-block; font-family: var(--font-display); font-size: 14px; line-height: 1.15; text-transform: uppercase; letter-spacing: 0.03em; color: #fff; background: rgba(0,0,0,0.55); padding: 3px 6px; border-radius: 4px; text-shadow: 0 2px 10px rgba(0,0,0,0.8); }
 
 /* ---------- Film strip divider ---------- */
 .filmstrip {
@@ -500,4 +459,31 @@ em { font-style: normal; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .reveal { opacity: 1; transform: none; }
+}
+
+/* Keep all three hero phones and their captions on screen on mobile */
+@media (max-width: 639px) {
+  .phone { padding: 5px; border-radius: 24px; }
+  .phone-main { width: 46vw; padding: 6px; border-radius: 29px; }
+  .phone-side { width: 31vw; }
+  .phone-left { margin-right: -7vw; }
+  .phone-right { margin-left: -7vw; }
+  .phone-screen, .phone-side .phone-screen { border-radius: 19px; }
+  .phone-main .phone-screen { border-radius: 23px; }
+  .phone-left .phone-ui { left: 3px; right: 7vw; }
+  .phone-right .phone-ui { left: 7vw; right: 3px; }
+  .phone-label { font-size: 12px; padding: 3px 4px; overflow-wrap: normal; }
+  .phone-left .scene-img { object-position: 65% center; }
+  .phone-right .scene-img { object-position: center; }
+  .phone-caption .cap-line { font-size: 14px; padding: 2px 5px; }
+}
+
+@media (max-width: 639px) {
+  .phone-main .letterbox-top { top: 24px; height: auto; padding: 0 12px; font-size: 7.5px; letter-spacing: 0.06em; }
+  .phone-main .phone-ui { bottom: 5%; }
+  .phone-main { width: 48vw; }
+  .phone-left { margin-right: -8vw; }
+  .phone-right { margin-left: -8vw; }
+  .phone-left .phone-ui { right: 8vw; }
+  .phone-right .phone-ui { left: 8vw; }
 }
