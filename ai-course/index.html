@@ -11,25 +11,30 @@
    1. COURSE NAME ....... "Faceless AI Video Lab" (working title). Appears
                           in <title>, meta tags, nav logo, hero, pricing,
                           sticky bar and footer.
-   2. PRICE ............. $47 (PLACEHOLDER PRICE). See the pricing card
-                          (.price-amount) and the sticky mobile bar.
-   3. CHECKOUT LINK ..... defined ONCE in assets/js/main.js as
-                          const CHECKOUT_URL = "#checkout";
-                          Every "Enroll" / CTA button reads from that one
-                          constant. Replace "#checkout" with your Stripe /
-                          Gumroad / Stan Store / etc. payment link.
+   2. PRICE ............. 7-day free trial, then Basic $39.99/month or
+                          $399/year; Plus $89.99/month or $899/year.
+                          See the pricing section (#pricing), sticky mobile
+                          bar and FAQ. Confirm the Plus features
+                          (search for "PLACEHOLDER: confirm Plus features").
+   3. CHECKOUT LINKS .... defined in assets/js/main.js as
+                          CHECKOUT_BASIC_MONTHLY, CHECKOUT_BASIC_ANNUAL,
+                          CHECKOUT_PLUS_MONTHLY and CHECKOUT_PLUS_ANNUAL.
+                          Replace each "#checkout" with the payment link for
+                          that plan, configured with a 7-day free trial.
+                          Other CTAs scroll to #pricing.
    4. CREATOR NAME ...... "[Your Name]" in the About section and footer.
    5. CREATOR PHOTO ..... the dashed frame in the About section.
                           Swap in <img src="assets/img/creator.jpg" alt="...">.
    6. CREATOR BIO ....... the "[Add a short bio...]" text in the About section.
    7. HERO STILLS ...... the three phones in the hero now show AI-generated
                           still images from assets/img/ (center .phone-main =
-                          Titanic POV; sides = Pompeii and What if). Optional:
-                          replace any still with a vertical <video> (9:16).
+                          animated character with a Lamborghini; sides =
+                          mansion and private jet skydive). Keep these as
+                          still pictures.
    8. EXAMPLE CLIPS ..... the three vertical frames in "Video examples"
                           ("Titanic POV", "Pompeii's last minute",
-                          "What if the Moon got 10x closer?") now show the
-                          same AI-generated still images. Real video clips
+                          "What if the Moon got 10x closer?") now show AI-generated
+                          still images. Real video clips
                           can still replace these stills:
                           <video src="..." poster="..." muted loop playsinline>.
    9. REVIEWS ........... the three dashed "Placeholder review" cards.
@@ -59,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-stills" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261229-pricing" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -80,7 +85,7 @@
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="btn btn-sm cta-checkout" href="#checkout" data-checkout>Enroll now</a>
+      <a class="btn btn-sm cta-checkout" href="#pricing">Start free trial</a>
     </div>
   </header>
 
@@ -99,14 +104,13 @@
             Make <span class="accent">viral AI videos</span> without showing your face.
           </h1>
           <p class="hero-sub reveal">
-            <strong>Faceless AI Video Lab</strong> shows you, step by step, how to turn ideas like <em>"You're the lookout on the Titanic"</em> into cinematic AI videos for TikTok, YouTube Shorts and Instagram Reels. No camera, no face, no film crew.
+            <strong>Faceless AI Video Lab</strong> shows you, step by step, how to turn simple ideas into cinematic AI videos for TikTok, YouTube Shorts and Instagram Reels. No camera, no face, no film crew.
           </p>
           <div class="hero-actions reveal">
-            <a class="btn btn-lg cta-checkout" href="#checkout" data-checkout>
-              Get instant access
+            <a class="btn btn-lg cta-checkout" href="#pricing">
+              Start free trial
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#examples">See the style</a>
           </div>
           <ul class="hero-checks reveal">
             <li>No camera or face needed</li>
@@ -419,7 +423,7 @@
           <!-- PLACEHOLDER: creator bio -->
           <p class="lead">[Add a short bio here: who you are, the AI videos you've made, and why you created this course. Two or three sentences works best.]</p>
           <p>[Add a second paragraph about the faceless videos or channels you've worked on, and what students will get from learning with you.]</p>
-          <a class="btn cta-checkout" href="#checkout" data-checkout>Join the course</a>
+          <a class="btn cta-checkout" href="#pricing">Start free trial</a>
         </div>
       </div>
     </section>
@@ -458,31 +462,90 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="eyebrow">Pricing</p>
-          <h2>One course. <span class="accent">One simple price.</span></h2>
+          <h2>Start <span class="accent">FREE for 7 days.</span></h2>
+          <p class="lead">Pick a plan and try it free for 7 days. Cancel anytime before the trial ends and you pay nothing.</p>
         </div>
-        <div class="price-card reveal">
-          <div class="price-glow" aria-hidden="true"></div>
-          <div class="price-strip" aria-hidden="true"></div>
-          <p class="price-name">Faceless AI Video Lab</p><!-- PLACEHOLDER: course name -->
-          <p class="price-line">
-            <!-- PLACEHOLDER PRICE: $47 — change the amount below and in the sticky mobile bar -->
-            <span class="price-amount">$47</span>
-            <span class="price-note">one-time payment</span>
-          </p>
-          <ul class="price-list">
-            <li>All 8 modules, from idea to monetization</li>
-            <li>Hook formulas and script templates</li>
-            <li>Prompt guides for consistent AI shots and characters</li>
-            <li>Editing, caption and posting checklists</li>
-            <li>Learn at your own pace</li>
-          </ul>
-          <a class="btn btn-lg btn-block cta-checkout" href="#checkout" data-checkout>
-            Enroll now
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-          <!-- PLACEHOLDER: optional guarantee / refund policy -->
-          <p class="price-foot">[Optional: add your refund or guarantee policy here]</p>
+        <div class="billing-toggle reveal" role="group" aria-label="Billing period">
+          <button type="button" class="billing-option" data-billing-choice="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" class="billing-option" data-billing-choice="annual" aria-pressed="false">Annual — <span class="billing-badge">save ~17%</span></button>
         </div>
+        <p class="sr-only" id="billingStatus" aria-live="polite"></p>
+        <div class="plans-grid">
+          <article class="price-card plan-card plan-basic reveal" data-plan="basic" aria-labelledby="plan-basic">
+            <div class="price-glow" aria-hidden="true"></div>
+            <div class="price-strip" aria-hidden="true"></div>
+            <div class="plan-head">
+              <span class="plan-badge plan-badge-basic">The essentials</span>
+              <h3 class="price-name" id="plan-basic">Basic</h3>
+              <p class="plan-desc">Everything you need to start making and posting faceless AI videos.</p>
+            </div>
+            <div class="plan-pricing">
+              <p class="trial-label">$0 for your first 7 days</p>
+              <p class="price-line">
+                <span class="price-amount" data-monthly="$39.99" data-annual="$399">$39.99</span>
+                <span class="price-note" data-monthly="/month" data-annual="/year">/month</span>
+              </p>
+              <div class="plan-billing">
+                <p data-billing="monthly">Billed monthly after your free trial.</p>
+                <div data-billing="annual" hidden>
+                  <p>≈ $33.25/mo, billed yearly</p>
+                  <p class="plan-save">Save $80.88 per year</p>
+                </div>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li>All 8 course modules</li>
+              <li>Hook &amp; script templates</li>
+              <li>New lessons as AI tools change</li>
+            </ul>
+            <div class="plan-action">
+              <a class="btn btn-lg btn-block cta-checkout plan-btn-basic" href="#checkout" data-plan-checkout="basic" aria-describedby="trial-terms-basic">
+                Start 7-day free trial
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <p class="price-foot" id="trial-terms-basic">Free for 7 days, then billed at the plan price. Cancel anytime.</p>
+            </div>
+          </article>
+          <article class="price-card plan-card plan-plus reveal" data-plan="plus" aria-labelledby="plan-plus">
+            <div class="price-glow" aria-hidden="true"></div>
+            <div class="price-strip" aria-hidden="true"></div>
+            <div class="plan-head">
+              <span class="plan-badge">Most popular</span>
+              <h3 class="price-name" id="plan-plus">Plus</h3>
+              <p class="plan-desc">For creators who want advanced lessons, extra resources and personal feedback.</p>
+            </div>
+            <div class="plan-pricing">
+              <p class="trial-label">$0 for your first 7 days</p>
+              <p class="price-line">
+                <span class="price-amount" data-monthly="$89.99" data-annual="$899">$89.99</span>
+                <span class="price-note" data-monthly="/month" data-annual="/year">/month</span>
+              </p>
+              <div class="plan-billing">
+                <p data-billing="monthly">Billed monthly after your free trial.</p>
+                <div data-billing="annual" hidden>
+                  <p>≈ $74.92/mo, billed yearly</p>
+                  <p class="plan-save">Save $180.88 per year</p>
+                </div>
+              </div>
+            </div>
+            <ul class="price-list">
+              <!-- PLACEHOLDER: confirm Plus features -->
+              <li class="plan-everything">Everything in Basic, plus:</li>
+              <li>Advanced cinematic modules</li>
+              <li>A prompt and shot library</li>
+              <li>The private creator community</li>
+              <li>Monthly feedback on your videos</li>
+            </ul>
+            <div class="plan-action">
+              <a class="btn btn-lg btn-block cta-checkout" href="#checkout" data-plan-checkout="plus" aria-describedby="trial-terms-plus">
+                Start 7-day free trial
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <p class="price-foot" id="trial-terms-plus">Free for 7 days, then billed at the plan price. Cancel anytime.</p>
+            </div>
+          </article>
+        </div>
+        <!-- PLACEHOLDER: optional guarantee / refund policy -->
       </div>
     </section>
 
@@ -515,6 +578,14 @@
             <div class="faq-answer"><p>No course can promise that. You'll learn the skills that give your videos a better chance, like strong hooks, clear stories and good pacing, but results depend on your ideas, consistency and the platforms.</p></div>
           </details>
           <details class="faq-item">
+            <summary>How does the free trial work?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Choose Basic or Plus, with monthly or annual billing, and start free for 7 days. If you cancel anytime before the trial ends, you pay nothing. Otherwise, after 7 days you're billed automatically for the plan you chose: $39.99/month or $399/year for Basic, or $89.99/month or $899/year for Plus. Your subscription renews monthly or annually until you cancel. You can cancel anytime.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>What's the difference between Basic and Plus?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Basic includes all 8 course modules, hook &amp; script templates, and new lessons as AI tools change. Plus includes everything in Basic, plus advanced cinematic modules, a prompt and shot library, the private creator community, and monthly feedback on your videos.</p><!-- PLACEHOLDER: confirm Plus features --></div>
+          </details>
+          <details class="faq-item">
             <summary>How do I access the course after I enroll?<span class="faq-icon" aria-hidden="true"></span></summary>
             <div class="faq-answer"><p>[Add access details here, e.g. "You'll get an email with your login link right after checkout."]</p><!-- PLACEHOLDER: access details --></div>
           </details>
@@ -533,9 +604,9 @@
           <div class="final-strip final-strip-top" aria-hidden="true"></div>
           <p class="eyebrow">Your first scene starts here</p>
           <h2>Ready to make AI videos <span class="accent">people can't scroll past?</span></h2>
-          <p>Join Faceless AI Video Lab and learn to create cinematic, faceless videos for TikTok, Shorts and Reels.</p>
-          <a class="btn btn-lg cta-checkout" href="#checkout" data-checkout>
-            Get instant access
+          <p>Try Faceless AI Video Lab free for 7 days and learn to create cinematic, faceless videos for TikTok, Shorts and Reels.</p>
+          <a class="btn btn-lg cta-checkout" href="#pricing">
+            Start free trial
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
           <div class="final-strip final-strip-bottom" aria-hidden="true"></div>
@@ -566,13 +637,12 @@
   <!-- ============ STICKY MOBILE CTA ============ -->
   <div class="sticky-cta" id="stickyCta" aria-hidden="true">
     <div class="sticky-price">
-      <!-- PLACEHOLDER PRICE: $47 -->
-      <b>$47</b>
-      <small>Faceless AI Video Lab</small>
+      <b>Free for 7 days</b>
+      <small>Cancel anytime</small>
     </div>
-    <a class="btn cta-checkout" href="#checkout" data-checkout tabindex="-1">Enroll now</a>
+    <a class="btn cta-checkout" href="#pricing" tabindex="-1">Start free trial</a>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261229-pricing"></script>
 </body>
 </html>

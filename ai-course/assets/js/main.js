@@ -2,20 +2,52 @@
    Faceless AI Video Lab — scripts
    ========================================================= */
 
-/* PLACEHOLDER: CHECKOUT LINK — change this ONE value.
-   Every "Enroll" / "Get instant access" / "Join the course" button
-   on the page uses it. Example: "https://buy.stripe.com/xxxxxxxx" */
-const CHECKOUT_URL = "#checkout";
+/* PLACEHOLDER: CHECKOUT LINKS — replace each value with the payment link
+   for that plan, configured with a 7-day free trial.
+   Example: "https://buy.stripe.com/xxxxxxxx" */
+const CHECKOUT_BASIC_MONTHLY = "#checkout";
+const CHECKOUT_BASIC_ANNUAL = "#checkout";
+const CHECKOUT_PLUS_MONTHLY = "#checkout";
+const CHECKOUT_PLUS_ANNUAL = "#checkout";
 
 (function () {
   "use strict";
 
-  // Point every CTA button at the single checkout link above.
-  document.querySelectorAll("[data-checkout]").forEach(function (el) {
-    el.setAttribute("href", CHECKOUT_URL);
+  // Monthly / annual pricing and plan-specific checkout links.
+  var checkoutLinks = {
+    basic: { monthly: CHECKOUT_BASIC_MONTHLY, annual: CHECKOUT_BASIC_ANNUAL },
+    plus: { monthly: CHECKOUT_PLUS_MONTHLY, annual: CHECKOUT_PLUS_ANNUAL }
+  };
+  var billingButtons = document.querySelectorAll("[data-billing-choice]");
+  var setBilling = function (period, announce) {
+    billingButtons.forEach(function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-billing-choice") === period ? "true" : "false");
+    });
+    document.querySelectorAll(".plan-card [data-monthly]").forEach(function (el) {
+      el.textContent = el.getAttribute("data-" + period);
+    });
+    document.querySelectorAll("[data-billing]").forEach(function (el) {
+      el.hidden = el.getAttribute("data-billing") !== period;
+    });
+    document.querySelectorAll("[data-plan-checkout]").forEach(function (el) {
+      var plan = el.getAttribute("data-plan-checkout");
+      el.setAttribute("href", checkoutLinks[plan][period]);
+    });
+    var status = document.getElementById("billingStatus");
+    if (status && announce) {
+      status.textContent = period === "annual"
+        ? "Showing annual pricing. Basic $399 per year. Plus $899 per year."
+        : "Showing monthly pricing. Basic $39.99 per month. Plus $89.99 per month.";
+    }
+  };
+  billingButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      setBilling(button.getAttribute("data-billing-choice"), true);
+    });
   });
+  setBilling("monthly", false);
 
-  // Footer year
+  // Footer year  // Footer year
   var year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 

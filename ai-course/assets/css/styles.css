@@ -487,3 +487,78 @@ em { font-style: normal; }
   .phone-left .phone-ui { right: 8vw; }
   .phone-right .phone-ui { left: 8vw; }
 }
+
+/* ---------- Subscription pricing ---------- */
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.pricing .section-head { margin-bottom: 28px; }
+.billing-toggle {
+  display: flex; justify-content: center; width: fit-content; max-width: 100%;
+  margin: 0 auto 32px; padding: 5px; gap: 4px;
+  border-radius: 14px; background: var(--surface); border: 1px solid var(--border-strong);
+}
+.billing-option {
+  display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+  border: 0; border-radius: 10px; padding: 11px 20px; cursor: pointer;
+  background: transparent; color: var(--muted); font-family: var(--font-body);
+  font-size: 15px; font-weight: 700; line-height: 1.2;
+  transition: background .2s var(--ease), color .2s var(--ease);
+}
+.billing-option:hover { color: var(--text); }
+.billing-option[aria-pressed="true"] { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; }
+.billing-badge { padding: 4px 8px; border-radius: 999px; background: rgba(255,255,255,0.1); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.billing-option[aria-pressed="true"] .billing-badge { background: rgba(0,0,0,0.2); }
+.plans-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 960px; margin: 0 auto; }
+.plans-grid .price-card { display: flex; flex-direction: column; max-width: 460px; width: 100%; min-width: 0; }
+.plans-grid .plan-basic { border-color: var(--border-strong); box-shadow: var(--shadow); background: linear-gradient(180deg, #15121a, #0e0b10); }
+.plan-basic .price-glow { opacity: .3; }
+.plans-grid .plan-plus { border-color: rgba(255, 90, 40, 0.75); }
+.plan-head, .plan-pricing, .plan-action { position: relative; }
+.plan-badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; }
+.plan-badge-basic { background: rgba(255,255,255,.07); color: var(--muted); }
+.plan-card .price-name { margin: 14px 0 10px; font-size: 34px; }
+.plan-desc { color: var(--muted); font-size: 15px; max-width: 340px; margin: 0 auto; }
+.plan-pricing { margin: 26px 0 22px; }
+.trial-label { color: #ff9a6b; font-size: 14px; font-weight: 700; }
+.plan-card .price-line { margin: 8px 0; gap: 8px; white-space: nowrap; }
+.plan-card .price-amount { font-size: 76px; padding-top: 4px; }
+.plan-card .price-note { font-size: 16px; }
+.plan-billing { margin-top: 12px; min-height: 60px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.plan-save { display: inline-block; margin-top: 5px; padding: 2px 10px; border-radius: 999px; background: rgba(255, 122, 26, .13); color: #ffb08f; font-size: 13px; font-weight: 700; }
+.plan-card .price-list { flex: 1; align-content: start; margin-bottom: 28px; }
+.plan-card .price-list li.plan-everything { font-weight: 700; }
+.btn.plan-btn-basic { background: rgba(255,255,255,.08); border-color: var(--border-strong); box-shadow: none; }
+.btn.plan-btn-basic:hover { background: rgba(255,255,255,.13); box-shadow: none; }
+.plan-card .price-foot { position: relative; color: var(--muted); line-height: 1.5; }
+
+@media (min-width: 760px) {
+  .plans-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+  .plans-grid .price-card {
+    max-width: none; padding: 44px 32px 30px;
+    display: grid; grid-row: span 4; grid-template-rows: subgrid;
+  }
+}
+@media (max-width: 759px) {
+  .plan-desc { max-width: none; }
+}
+@media (max-width: 480px) {
+  .plans-grid .price-card { padding: 40px 18px 24px; }
+  .plan-card .price-amount { font-size: 64px; }
+  .billing-option { padding: 10px 10px; font-size: 14px; gap: 0; }
+  .billing-badge { padding: 3px 6px; font-size: 11px; }
+  .plan-card .btn-lg { padding: 17px 12px; font-size: 16px; }
+}
+@media (max-width: 960px) {
+  .nav .btn-sm { flex: none; }
+  .sticky-cta > .btn { flex: none; padding: 14px 16px; font-size: 14px; }
+  .sticky-price b { font-size: 22px; white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  .logo { font-size: 14px; gap: 7px; }
+  .nav .btn-sm { padding: 10px 9px; font-size: 12px; }
+  .billing-toggle { gap: 2px; padding: 4px; }
+  .billing-option { padding: 9px 8px; font-size: 13px; }
+  .sticky-cta { gap: 8px; padding-left: 12px; }
+  .sticky-price b { font-size: 19px; }
+  .sticky-cta > .btn { padding: 12px; font-size: 13px; }
+}
