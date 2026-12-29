@@ -1,0 +1,111 @@
+
+/* Member course pages — uses the landing page colors and typography. */
+.access-page { background: radial-gradient(ellipse at top, rgba(255,59,31,.13), transparent 600px), var(--bg); font-size: 17px; line-height: 1.7; }
+.access-page [hidden] { display: none !important; }
+.access-wrap { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 20px; }
+.access-nav { border-bottom: 1px solid var(--border); background: rgba(7,6,10,.8); }
+.access-nav-inner { display: flex; justify-content: space-between; align-items: center; min-height: 68px; }
+.access-badge { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; border: 1px solid var(--border-strong); border-radius: 999px; padding: 4px 12px; }
+.access-hero { padding: 40px 0 32px; }
+.welcome { display: inline-block; color: #fff; background: var(--accent-soft); border: 1px solid rgba(255,90,50,.4); padding: 8px 14px; border-radius: 10px; font-size: 15px; font-weight: 600; margin-bottom: 22px; line-height: 1.4; }
+.access-hero h1 { font-size: clamp(44px,7vw,76px); line-height: 1.02; overflow-wrap: break-word; }
+.bookmark { color: var(--muted); margin: 18px 0 24px; max-width: 650px; }
+.access-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.access-page .btn { line-height: 1.2; white-space: normal; text-align: center; padding: 12px 18px; font-size: 14px; }
+.tools-box { padding: 26px; border: 1px solid rgba(255,90,50,.3); background: var(--surface); border-radius: var(--radius); }
+.access-page .eyebrow { margin: 0 0 8px; font-size: 12px; }
+.tools-box h2 { font-size: 34px; }
+.tools-list { margin-top: 18px; display: grid; gap: 12px; }
+.tools-list li { padding: 18px; border-radius: var(--radius-sm); background: var(--bg-2); border: 1px solid var(--border); }
+.tools-list a { color: #ff7a55; font-weight: 700; overflow-wrap: anywhere; }
+.tools-list p { color: #c9c1c2; font-size: 15px; margin-top: 5px; }
+.access-copyright { margin: 18px 0 36px; padding: 16px 20px; border-left: 3px solid var(--accent); background: var(--bg-2); color: #c9c1c2; font-size: 14px; line-height: 1.6; border-radius: 0 10px 10px 0; }
+.access-copyright strong { color: var(--text); }
+.course-tabs { display: flex; gap: 8px; padding: 6px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; margin-bottom: 28px; }
+.course-tabs button { flex: 1; border: 0; border-radius: 9px; background: transparent; color: var(--muted); padding: 12px 10px; font-size: 14px; font-weight: 700; cursor: pointer; line-height: 1.3; }
+.course-tabs button[aria-selected="true"] { background: var(--accent); color: white; }
+.course-title-row { display: flex; gap: 20px; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.course-name { font-size: clamp(30px,4vw,40px); }
+.course-sub { color: #c9c1c2; margin-top: 10px; max-width: 650px; }
+.course-title-row .btn { flex-shrink: 0; }
+.toc { border: 1px solid var(--border); background: var(--bg-2); padding: 16px 22px; border-radius: var(--radius-sm); margin: 20px 0; }
+.toc summary { cursor: pointer; font-weight: 700; font-size: 15px; }
+.toc ol { padding-left: 22px; margin-top: 14px; list-style: decimal; }
+.toc li { font-size: 15px; margin: 7px 0; padding-left: 4px; }
+.lesson { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; margin: 18px 0; color: #e5dfdc; }
+.lesson h2 { font-size: clamp(29px,4vw,36px); color: var(--text); margin-bottom: 20px; line-height: 1.1; }
+.lesson h3 { font-family: var(--font-body); text-transform: none; font-size: 17px; font-weight: 700; color: #fff; margin: 24px 0 14px; line-height: 1.4; }
+.lesson p + p { margin-top: 16px; }
+.lesson > * + * { margin-top: 16px; }
+.lesson ul, .lesson ol { padding-left: 24px; }
+.lesson ul { list-style: disc; }
+.lesson ol { list-style: decimal; }
+.lesson li + li { margin-top: 10px; }
+.lesson li::marker { color: #ff7a1a; }
+.access-page main .lesson a, .access-footer a, .toc a { color: #ff825e; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.toc a { color: #e5dfdc; text-decoration: none; }
+.toc a:hover { color: #ff825e; }
+.template, .assignment { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; padding: 17px 18px; border-radius: 12px; background: #0c0a0f; border: 1px solid var(--border-strong); }
+.assignment { background: rgba(255,59,31,.09); border-color: rgba(255,59,31,.32); }
+.lesson ul.copy-list { padding: 0; list-style: none; display: grid; gap: 10px; }
+.copy-list li + li { margin: 0; }
+.copy-btn { flex: none; border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text); border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.copy-btn:hover { border-color: var(--accent-2); }
+.table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border-strong); border-radius: 12px; }
+.course table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; text-align: left; }
+.course th { background: var(--surface-2); padding: 12px; color: #fff; font-weight: 700; }
+.course td { padding: 12px; border-top: 1px solid var(--border); vertical-align: top; }
+.diagram { margin: 22px 0; padding: 22px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-2); }
+.diagram-title { font-weight: 700; color: #fff; font-size: 16px; line-height: 1.4; }
+.diagram .diagram-sub, .diagram figcaption { font-size: 13px; color: var(--muted); margin-top: 6px; }
+.diagram figcaption { margin-top: 14px; }
+.course ol.roadmap { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; padding: 0; margin-top: 16px; list-style: none; }
+.course ol.roadmap li { margin: 0; padding: 14px 10px; text-align: center; background: var(--accent-soft); border: 1px solid rgba(255,90,50,.3); border-radius: 10px; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.course ol.funnel { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 0; margin-top: 16px; list-style: none; }
+.course ol.funnel li { width: 100%; margin: 0; text-align: center; padding: 10px; border-radius: 9px; background: var(--accent-soft); border: 1px solid rgba(255,90,50,.3); font-size: 14px; }
+.course ol.funnel li:nth-child(2) { width: 88%; }
+.course ol.funnel li:nth-child(3) { width: 76%; }
+.course ol.funnel li:nth-child(4) { width: 64%; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+.compare-card { display: flex; flex-direction: column; gap: 5px; padding: 16px; border: 1px solid var(--border-strong); border-radius: 10px; font-size: 15px; line-height: 1.45; }
+.compare-card.highlight { border-color: rgba(255,90,50,.6); background: var(--accent-soft); }
+.dash-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin: 18px 0; }
+.dash-stats strong { display: block; font-size: 21px; line-height: 1.3; color: #fff; }
+.dash-stats span { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.chart { width: 100%; height: auto; margin-top: 8px; }
+.chart-labels { display: flex; justify-content: space-between; padding: 0; font-size: 12px; color: var(--muted); margin-top: 5px; }
+.course ul.checklist { padding: 0; list-style: none; }
+.checklist label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.checklist input { width: 19px; height: 19px; margin-top: 5px; accent-color: var(--accent); flex: none; }
+.access-footer { margin-top: 48px; padding: 30px 0 40px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+.access-footer p + p { margin-top: 12px; }
+.copy-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.curriculum-group + .curriculum-group { margin-top: 44px; }
+@media (max-width: 640px) {
+ .access-page { font-size: 16px; }
+ .access-wrap { padding: 0 16px; }
+ .access-hero { padding: 28px 0 24px; }
+ .access-hero h1 { font-size: 46px; }
+ .access-actions .btn { flex: 1 1 100%; }
+ .tools-box { padding: 18px; }
+ .tools-box h2 { font-size: 30px; }
+ .course-title-row { flex-direction: column; align-items: flex-start; }
+ .lesson { padding: 21px 17px; }
+ .template, .assignment { flex-direction: column; gap: 12px; padding: 14px; }
+ .copy-btn { align-self: flex-end; }
+ .course th, .course td { padding: 10px 8px; font-size: 13.5px; overflow-wrap: anywhere; }
+ .diagram { padding: 15px; }
+ .course ol.roadmap { grid-template-columns: repeat(2,1fr); }
+ .compare { gap: 8px; }
+ .compare-card { padding: 11px; font-size: 13.5px; overflow-wrap: anywhere; }
+ .dash-stats { grid-template-columns: 1fr 1fr; }
+ .dash-stats > div:first-child { grid-column: 1 / -1; }
+ .chart-labels { font-size: 11px; }
+ .course ol.funnel li:nth-child(n) { width: 100%; }
+}
+@media print {
+ .access-nav, .access-actions, .copy-btn, .course-tabs { display: none !important; }
+ .course[hidden] { display: block !important; }
+}
+
+@media (max-width: 640px) { .dash-stats strong { font-size: 18px; white-space: nowrap; } }
